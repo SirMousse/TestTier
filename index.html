@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Medien in HTML</title>
+        <style>
+            .bild{
+                width: 50%;
+                height: auto;
+            }
+            /*
+            Wichtigsten Größeneinheiten
+            px -> Pixel (feste Größe)   -> Bsp. width: 300px;
+            
+            % -> Prozent vom Elternelement -> Bsp.: width: 50%;
+
+            rem -> Bezieht sich auf die Schriftgröße von <html> -> Bsp.: width: 10rem;
+
+            em -> Bezieht sich auf die Schriftgröße des Elternelements -> width: 10em;
+
+            vw -> Prozente der Fensterbreite (Viewport Width) -> Bsp.: width: 50vw;
+
+            vh -> Przente der Fensterhöhe (Viewport Height) -> Bsp.: height: 50vh;
+            */
+        </style>
+    </head>
+    
+    <body>
+        <header>
+            <h1>Medien in HTML: Bilder, Audio und Videos</h1>
+
+            <p>
+                Mit HTML kannst du verschiedene Medien in deine Webseite einbauen: Bilder, Audio-Dateien(z.B. Musik) und Videos.
+                Diese Medien machen Inhalte anschaulicher und verständlicher.
+            </p>
+        </header>
+
+        <main>
+            <section>
+                <h2>1. Bilder einbinden (&lt;img&gt;)</h2>
+
+                <h3>Variante 1: Standard Bild</h3>
+                <img src="./img/cat.png" alt="Das ist eine rote, junge Katze mit grünen Augen, die an den Pfoten von einer Person (im Hintergrund) gehalten wird.">
+                <!-- img = image (Bild) -> Sagt aus hier wird ein Bild eingebunden
+                    src = source (Quelle) -> sagt an wo das Bild hinterlegt ist
+                    alt = alternative (Alternative Erklärung) -> beschreibt das Bild für den Screenreader oder falls das Bild mal nicht geladen werden kann-->
+
+                <h3>Variante 2: Bilder mit fester Breite</h3>
+                <img src="./img/rabbit.png" 
+                    alt="Das ist ein junges Kaninchen, mit roten Augen udn weißem Fell, welches im Gras sitzt und niedlich aussieht."
+                    width="350">
+                <!-- width = steht für breite
+                    width="350" = das Bild wird immer mit 350 Pixel breite jetzt dargestellt / Höhe passt sich automatisch der Breite an
+                    width="25%" = das Bild wird in 25% der Auflösung der Seite angezeigt, vorraussetzung ist das die Seitenbreite 100% berechnet wird-->
+                
+                <h3>Variante 3: Bild mit CSS Klasse</h3>
+                <img src="./img/bird.png" alt="Das ist ein Nymphensittich, der auf einem Zweig sitzt und zur Seite schaut." class="bild">
+            
+                <h3>Variante 4: Klickbares Bild</h3>
+                <a href="https://tierschutz-berlin.de/tiere/?_gl=1*hqv206*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw857RBhAgEiwAI-1yKE3VSe7rlpUsTLpO8Z3P4CEztmqf39gGoWjfnq-Ofyxb2FIm7NnPiBoCihoQAvD_BwE"
+                target="_blank" rel="noopener noreferrer">
+                    <img src="./img/dog.png" alt="Das ist ein Golden Retriever Welpe mit großen braunen Augen, 
+                    der eine rote Schleife am Hals trägt und ein neues Zuhause sucht!">
+                </a>
+                <!-- Das Bild funktioniert wie ein Link! Beim Anklicken wird eine andere Seite geöffnet!
+                    Link + Bild = Anklickbares Bild-->
+            </section>
+        </main>
+
+    </body>
+</html>
